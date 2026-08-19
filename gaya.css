@@ -1,0 +1,444 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.7;
+    color: #2d3748;
+    background-color: #fff;
+}
+
+.bungkus {
+    width: 92%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+.tombol {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.25s ease;
+    border: none;
+    cursor: pointer;
+    font-size: 0.98rem;
+}
+
+.tombol.utama {
+    background-color: #2563eb;
+    color: white;
+}
+
+.tombol.utama:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.tombol.biasa {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    background-color: transparent;
+}
+
+.tombol.biasa:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.judul-bagian {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.judul-bagian h2 {
+    font-size: 1.7rem;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+
+.judul-bagian p {
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.nav-bar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
+    padding: 1rem 0;
+    z-index: 100;
+}
+
+.nav-bar .bungkus {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-saya { font-size: 1.3rem; color: #1e293b; }
+
+.menu-utama {
+    display: flex;
+    gap: 1.75rem;
+}
+
+.menu-utama a {
+    font-size: 0.95rem;
+    color: #475569;
+    padding-bottom: 0.25rem;
+    border-bottom: 2px solid transparent;
+}
+
+.menu-utama a:hover {
+    color: #2563eb;
+    border-bottom-color: #2563eb;
+}
+
+.tombol-menu {
+    display: none;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.tombol-menu span {
+    width: 24px;
+    height: 3px;
+    background-color: #334155;
+    border-radius: 2px;
+}
+
+.halaman-awal {
+    padding: 8rem 0 5rem;
+    background-color: #f8fafc;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.halaman-awal .bungkus {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+}
+
+.teks-awal h1 {
+    font-size: 2.2rem;
+    line-height: 1.3;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+}
+
+.teks-awal p {
+    font-size: 1.05rem;
+    color: #64748b;
+    margin-bottom: 2rem;
+}
+
+.tombol-grup {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.gambar-awal {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.kotak-bulat {
+    position: absolute;
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    background-color: #dbeafe;
+}
+
+.kotak-kode {
+    position: relative;
+    background-color: #1e293b;
+    color: #94a3b8;
+    padding: 2rem;
+    border-radius: 8px;
+    font-family: monospace;
+    font-size: 0.95rem;
+    line-height: 1.8;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.15);
+}
+
+.layanan { padding: 5rem 0; }
+
+.daftar-layanan {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.kartu-layanan {
+    background-color: #f8fafc;
+    padding: 2rem;
+    border-radius: 8px;
+    border-left: 3px solid #2563eb;
+}
+
+.icon-layanan {
+    width: 44px;
+    height: 44px;
+    border-radius: 6px;
+    background-color: #eff6ff;
+    color: #2563eb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.kartu-layanan h3 {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    color: #1e293b;
+}
+
+.kartu-layanan p {
+    font-size: 0.95rem;
+    color: #64748b;
+    line-height: 1.65;
+}
+
+.portofolio {
+    background-color: #f8fafc;
+    padding: 5rem 0;
+}
+
+.karya-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 2rem;
+}
+
+.karya-item {
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.karya-warna { height: 160px; }
+.biru-muda { background-color: #bfdbfe; }
+.hijau-muda { background-color: #d1fae5; }
+.ungu-muda { background-color: #ddd6fe; }
+.oren-muda { background-color: #fed7aa; }
+
+.karya-deskripsi { padding: 1.25rem; }
+.karya-deskripsi h4 {
+    font-size: 1rem;
+    margin-bottom: 0.5rem;
+    color: #1e293b;
+}
+.karya-deskripsi p {
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+.harga { padding: 5rem 0; }
+
+.bungkus-harga {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+    align-items: flex-start;
+}
+
+.kotak-harga {
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 2rem;
+    position: relative;
+}
+
+.kotak-harga.utama {
+    border-color: #2563eb;
+    background-color: #f8fafc;
+    transform: scale(1.03);
+}
+
+.label-pilihan {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #2563eb;
+    color: white;
+    font-size: 0.8rem;
+    padding: 0.2rem 1rem;
+    border-radius: 20px;
+}
+
+.kotak-harga h4 {
+    font-size: 1.1rem;
+    margin-bottom: 0.75rem;
+    color: #1e293b;
+}
+
+.angka-harga {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2563eb;
+    margin-bottom: 1.25rem;
+}
+
+.kotak-harga ul { margin-bottom: 1.5rem; }
+.kotak-harga li {
+    padding: 0.4rem 0;
+    border-bottom: 1px solid #f1f5f9;
+    font-size: 0.95rem;
+    color: #475569;
+}
+.kotak-harga li:last-child { border-bottom: none; }
+.kotak-harga .tombol { width: 100%; text-align: center; }
+
+.kontak {
+    background-color: #f8fafc;
+    padding: 5rem 0;
+}
+
+.kontak-bungkus {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 3rem;
+}
+
+.info-saya h3 {
+    font-size: 1.2rem;
+    margin-bottom: 1.5rem;
+    color: #1e293b;
+}
+
+.baris-kontak {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+    color: #475569;
+    font-size: 0.98rem;
+}
+
+.baris-kontak i {
+    color: #2563eb;
+    font-size: 1.1rem;
+    margin-top: 0.15rem;
+}
+
+.tautan-sosial {
+    display: flex;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+
+.tautan-sosial a {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #e2e8f0;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+
+.tautan-sosial a:hover {
+    background-color: #2563eb;
+    color: white;
+}
+
+.form-pesan {
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+}
+
+.kolom-form { margin-bottom: 1.25rem; }
+.kolom-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+    color: #334155;
+}
+
+.kolom-form input,
+.kolom-form select,
+.kolom-form textarea {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    color: #334155;
+}
+
+.kolom-form input:focus,
+.kolom-form select:focus,
+.kolom-form textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.kolom-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-pesan button {
+    width: 100%;
+    font-size: 1rem;
+}
+
+.kaki-halaman {
+    background-color: #1e293b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 2rem 0;
+    font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+    .tombol-menu { display: flex; }
+    .menu-utama {
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background-color: #fff;
+        flex-direction: column;
+        padding: 1rem 0;
+        gap: 0;
+        border-bottom: 1px solid #e2e8f0;
+        display: none;
+    }
+    .menu-utama.buka { display: flex; }
+    .menu-utama li { padding: 0.85rem 2rem; }
+    .halaman-awal .bungkus { grid-template-columns: 1fr; }
+    .gambar-awal { display: none; }
+    .kontak-bungkus { grid-template-columns: 1fr; }
+    .kotak-harga.utama { transform: scale(1); }
+    .teks-awal h1 { font-size: 1.8rem; }
+}
